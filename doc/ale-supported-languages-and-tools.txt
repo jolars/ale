@@ -604,6 +604,7 @@ Notes:
   * `qmlfmt`
   * `qmllint`
 * R
+  * `arity`
   * `languageserver`
   * `lintr`
   * `styler`

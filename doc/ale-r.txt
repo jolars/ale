@@ -3,6 +3,39 @@ ALE R Integration                                               *ale-r-options*
 
 
 ===============================================================================
+arity                                                               *ale-r-arity*
+
+arity is a language server, formatter, and linter for R. The `arity` linter
+runs the language server (`arity lsp`) to report diagnostics, and the `arity`
+fixer formats R with `arity format`.
+
+Project-level configuration is read from an `arity.toml` file discovered by
+walking up from the file being edited. See https://github.com/jolars/arity for
+more information.
+
+                                               *ale-options.r_arity_executable*
+                                                     *g:ale_r_arity_executable*
+                                                     *b:ale_r_arity_executable*
+r_arity_executable
+g:ale_r_arity_executable
+  Type: |String|
+  Default: `'arity'`
+
+  This variable can be changed to change the path to arity.
+
+                                                  *ale-options.r_arity_options*
+                                                        *g:ale_r_arity_options*
+                                                        *b:ale_r_arity_options*
+r_arity_options
+g:ale_r_arity_options
+  Type: |String|
+  Default: `''`
+
+  This variable can be changed to pass additional arguments to the `arity
+  format` command used by the fixer.
+
+
+===============================================================================
 languageserver                                           *ale-r-languageserver*
 
                                              *ale-options.r_languageserver_cmd*
