@@ -440,6 +440,7 @@ Notes:
   * `marksman`
   * `mdformat`
   * `mdl`
+  * `panache`
   * `pandoc`
   * `prettier`
   * `proselint`

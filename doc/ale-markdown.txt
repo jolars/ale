@@ -179,6 +179,41 @@ g:ale_markdown_mdl_options
 
 
 ===============================================================================
+panache                                                  *ale-markdown-panache*
+
+panache is a language server, formatter, and linter for Markdown, Quarto, and R
+Markdown. The `panache` linter runs the language server (`panache lsp`) to
+report diagnostics, and the `panache` fixer formats documents with `panache
+format`. The linter and fixer are registered for the `markdown`, `pandoc`,
+`quarto`, `rmd`, and `rmarkdown` filetypes.
+
+Project-level configuration is read from a `panache.toml` (or `.panache.toml`)
+file discovered by walking up from the file being edited. See
+https://github.com/jolars/panache for more information.
+
+                                      *ale-options.markdown_panache_executable*
+                                            *g:ale_markdown_panache_executable*
+                                            *b:ale_markdown_panache_executable*
+markdown_panache_executable
+g:ale_markdown_panache_executable
+  Type: |String|
+  Default: `'panache'`
+
+  This variable can be changed to change the path to panache.
+
+                                         *ale-options.markdown_panache_options*
+                                               *g:ale_markdown_panache_options*
+                                               *b:ale_markdown_panache_options*
+markdown_panache_options
+g:ale_markdown_panache_options
+  Type: |String|
+  Default: `''`
+
+  This variable can be changed to pass additional arguments to the `panache
+  format` command used by the fixer.
+
+
+===============================================================================
 pandoc                                                    *ale-markdown-pandoc*
 
                                        *ale-options.markdown_pandoc_executable*

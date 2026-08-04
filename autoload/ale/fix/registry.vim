@@ -467,6 +467,11 @@ let s:default_registry = {
 \       'suggested_filetypes': ['markdown'],
 \       'description': 'Fix markdown files with pandoc.',
 \   },
+\   'panache': {
+\       'function': 'ale#fixers#panache#Fix',
+\       'suggested_filetypes': ['markdown', 'pandoc', 'quarto', 'rmd', 'rmarkdown'],
+\       'description': 'Format Markdown, Quarto, and R Markdown files with panache.',
+\   },
 \   'mdformat': {
 \       'function': 'ale#fixers#mdformat#Fix',
 \       'suggested_filetypes': ['markdown'],

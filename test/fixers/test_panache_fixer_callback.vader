@@ -1,0 +1,20 @@
+Before:
+  call ale#assert#SetUpFixerTest('markdown', 'panache')
+
+After:
+  call ale#assert#TearDownFixerTest()
+
+Execute(The default command should be correct):
+  AssertFixer
+  \ {
+  \   'command': ale#Escape('panache') . ' format --stdin-filename %s',
+  \ }
+
+Execute(The executable and options should be configurable):
+  let g:ale_markdown_panache_executable = 'foobar'
+  let g:ale_markdown_panache_options = '--wrap sentence'
+
+  AssertFixer
+  \ {
+  \   'command': ale#Escape('foobar') . ' format --wrap sentence --stdin-filename %s',
+  \ }

@@ -450,6 +450,7 @@ formatting.
   * [marksman](https://github.com/artempyanykh/marksman) :speech_balloon:
   * [mdformat](https://github.com/hukkin/mdformat)
   * [mdl](https://github.com/mivok/markdownlint)
+  * [panache](https://github.com/jolars/panache) :speech_balloon:
   * [pandoc](https://pandoc.org)
   * [prettier](https://github.com/prettier/prettier)
   * [proselint](http://proselint.com/)

@@ -3783,6 +3783,7 @@ documented in additional help files.
     marksman..............................|ale-markdown-marksman|
     mdformat..............................|ale-markdown-mdformat|
     mdl...................................|ale-markdown-mdl|
+    panache...............................|ale-markdown-panache|
     pandoc................................|ale-markdown-pandoc|
     prettier..............................|ale-markdown-prettier|
     pymarkdown............................|ale-markdown-pymarkdown|
