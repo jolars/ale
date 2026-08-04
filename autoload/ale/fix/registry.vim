@@ -42,6 +42,11 @@ let s:default_registry = {
 \       'suggested_filetypes': ['python'],
 \       'description': 'Fix PEP8 issues with autopep8.',
 \   },
+\   'badness': {
+\       'function': 'ale#fixers#badness#Fix',
+\       'suggested_filetypes': ['bib', 'tex'],
+\       'description': 'Format LaTeX and BibTeX files with badness.',
+\   },
 \   'bibclean': {
 \       'function': 'ale#fixers#bibclean#Fix',
 \       'suggested_filetypes': ['bib'],

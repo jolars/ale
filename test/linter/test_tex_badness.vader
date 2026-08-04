@@ -1,0 +1,23 @@
+Before:
+  call ale#assert#SetUpLinterTest('tex', 'badness')
+
+After:
+  call ale#assert#TearDownLinterTest()
+
+Execute(The default executable path should be correct):
+  AssertLinter 'badness', ale#Escape('badness') . ' lsp'
+
+Execute(The executable should be configurable):
+  let g:ale_tex_badness_executable = '/path/to/badness'
+
+  AssertLinter '/path/to/badness', ale#Escape('/path/to/badness') . ' lsp'
+
+Execute(The project root should be detected correctly with a configuration file):
+  call ale#test#SetFilename('../test-files/badness/subdir/file.tex')
+
+  AssertLSPProject ale#path#Simplify(g:dir . '/../test-files/badness')
+
+Execute(The project root should be empty when no project files can be detected):
+  call ale#test#SetFilename('../test-files/dummy')
+
+  AssertLSPProject ''

@@ -70,6 +70,7 @@ formatting.
 * Bazel
   * [buildifier](https://github.com/bazelbuild/buildtools) :speech_balloon:
 * BibTeX
+  * [badness](https://github.com/jolars/badness) :speech_balloon:
   * [bibclean](http://ftp.math.utah.edu/pub/bibclean/)
 * Bicep
   * [bicep](https://github.com/Azure/bicep) :floppy_disk: :speech_balloon:
@@ -403,6 +404,7 @@ formatting.
   * [languageserver](https://github.com/fwcd/KotlinLanguageServer) see `:help ale-integration-kotlin` for configuration instructions
 * LaTeX
   * [alex](https://github.com/get-alex/alex)
+  * [badness](https://github.com/jolars/badness) :speech_balloon:
   * [chktex](http://www.nongnu.org/chktex/)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [lacheck](https://www.ctan.org/pkg/lacheck)

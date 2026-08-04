@@ -60,6 +60,7 @@ Notes:
 * Bazel
   * `buildifier`
 * BibTeX
+  * `badness`
   * `bibclean`
 * Bicep
   * `bicep`
@@ -393,6 +394,7 @@ Notes:
   * `languageserver`
 * LaTeX (tex)
   * `alex`
+  * `badness`
   * `chktex`
   * `cspell`
   * `lacheck`

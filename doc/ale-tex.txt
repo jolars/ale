@@ -3,6 +3,42 @@ ALE TeX Integration                                           *ale-tex-options*
 
 
 ===============================================================================
+badness                                                       *ale-tex-badness*
+
+badness is a language server, formatter, and linter for LaTeX and BibTeX. The
+`badness` linter runs the language server (`badness lsp`) to report diagnostics,
+and the `badness` fixer formats documents with `badness format`. The linter and
+fixer are registered for the `tex` filetype (`.tex`, `.sty`, `.cls`, `.dtx`,
+...) and the `bib` filetype (`.bib`); badness dispatches the language by file
+extension.
+
+Project-level configuration is read from a `badness.toml` file discovered by
+walking up from the file being edited. See https://github.com/jolars/badness
+for more information.
+
+                                           *ale-options.tex_badness_executable*
+                                                 *g:ale_tex_badness_executable*
+                                                 *b:ale_tex_badness_executable*
+tex_badness_executable
+g:ale_tex_badness_executable
+  Type: |String|
+  Default: `'badness'`
+
+  This variable can be changed to change the path to badness.
+
+                                              *ale-options.tex_badness_options*
+                                                    *g:ale_tex_badness_options*
+                                                    *b:ale_tex_badness_options*
+tex_badness_options
+g:ale_tex_badness_options
+  Type: |String|
+  Default: `''`
+
+  This variable can be changed to pass additional arguments to the `badness
+  format` command used by the fixer.
+
+
+===============================================================================
 chktex                                                         *ale-tex-chktex*
 
                                             *ale-options.tex_chktex_executable*
